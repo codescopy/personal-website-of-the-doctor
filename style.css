@@ -1,0 +1,506 @@
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    margin: 0;
+    overflow-x: hidden;
+}
+
+
+
+.no-scroll {
+  overflow: hidden;
+}
+
+li {
+    list-style-type: none;
+    margin-left: 90px;
+}
+
+a {
+    text-decoration: none;
+    color: black;
+}
+
+.name-of-author {
+    white-space: nowrap;
+    margin-right: 10px;
+}
+
+ul {
+    display: flex;
+    flex-direction: row;
+}
+
+nav {
+    display: grid;
+    
+    grid-template-columns: 1fr 1fr;
+}
+
+.nahno, .khadamat, .itasil-bina, .tawsiyat {
+    font-size: 20px;
+    font-weight: bold;
+    margin-top: 15px;
+    white-space: nowrap;
+}
+
+footer {
+    border-top: 2px solid rgb(208, 208, 208);
+    display: flex;
+    justify-content: center;
+    background-color: rgb(144, 144, 144);
+}
+
+footer p {
+    color: white;
+}
+
+.copy-right {
+    font-weight: 500;
+}
+
+header {
+    position: sticky;
+    top: 0;
+    background-color: rgb(213, 219, 225);
+    box-shadow: 0px 2px 5px rgb(161, 161, 161);
+    z-index: 1;
+}
+
+section {
+  scroll-margin-top: 80px; /* same as header height */
+}
+
+.khadamat-sec {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.four-services {
+    display: grid;
+    flex-direction: row;
+    grid-template-columns: 1fr 1fr 1fr;
+    box-shadow: 0 0 5px rgb(153, 153, 153);
+    margin-bottom: 50px;
+}
+
+.khidma {
+    border: 2px solid rgb(195, 195, 195);
+    padding-bottom: 10px;
+    margin: 10px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.khidma img {
+    width: 100%;
+    height: 170px;
+}
+
+.khidma h3, .khidma p {
+    margin-bottom: 0;
+}
+
+.khidma p {
+    font-size: 10px;
+}
+
+.itasil-bina-sec {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding-bottom: 150px;
+}
+
+.itasil-bina-div {
+    display: grid;
+    flex-direction: row;
+    grid-template-columns: 1fr 1fr 1fr;
+    row-gap: 50px;
+    column-gap: 200px;
+}
+
+.itasil-bina-div a {
+    font-size: 100px;
+    box-shadow: 0 0 5px rgb(153, 153, 153);
+    padding: 10px 50px;
+    border-radius: 10px;
+    align-items: center;
+    height: 120px;
+    width: 100px;
+    color: rgba(102, 102, 254, 0.822);
+    transition: font-size 0.3s;
+}
+
+.itasil-bina-div a:hover {
+    font-size: 112px;
+    cursor: pointer;
+}
+
+.itasil-bina-sec h1 {
+    margin-bottom: 90px;
+}
+
+.tawsiyat-sec {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding-bottom: 50px;
+}
+
+.name-author a {
+    text-decoration: none;
+}
+
+.one-tawsiya img {
+    width: 50px;
+    border-radius: 50px;
+    margin: 0;
+}
+
+
+.all-tawsiyat {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+}
+
+.one-tawsiya {
+    background-color: rgb(250, 225, 191);
+    margin: 5px;
+    width: 300px;
+    height: 200px;
+    padding: 10px;
+    border-radius: 20px;
+    box-shadow: 0 0 5px rgba(196, 196, 196, 0.9);
+}
+
+.stars {
+    font-size: 28px;
+    color: gold;
+    padding-bottom: 9px;
+
+}
+
+.one-tawsiya div h4 {
+    margin: 0;
+}
+
+.one-tawsiya p {
+    margin: 0;
+}
+
+.tawsiyat-content {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.profile {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+}
+
+.profile h4 {
+   padding: 20px;
+}
+
+.mosaada {
+    border: 2px solid black;
+    padding: 20px;
+    border-radius: 10px;
+    background-color: rgb(229, 239, 250);
+    margin-top: 60px;
+    
+}
+
+
+.image-author {
+   border-radius: 50%;
+   margin: 50px;
+}
+
+.tabib {
+  display: flex;
+  background-color: rgb(229, 239, 250);
+  justify-content: center;
+  width: 500px;
+  font-size: 50px;
+  border-radius: 30px
+}
+
+.nahno-paragraph {
+  padding: 0 70px;
+  width: 500px;
+}
+
+.nahno-section {
+   display: flex;
+   flex-direction: row;
+   padding-bottom: 130px;
+   overflow: hidden;
+
+}
+
+
+.info-doctor {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    
+}
+
+.img-nahno {
+    margin-left: 70px;
+}
+
+.menu i {
+        display: none;
+    }
+
+    .menu-items {
+        position: absolute;
+        opacity: 0;
+        display: block;
+        transform: translateX(100%);
+        transition: opacity 0.5s 0s;
+        transition: transform 1s ease, opacity 0.4s ease;
+        
+    }
+
+.menu {
+    opacity: 0;
+}
+
+   .hide-the-background {
+    position: absolute;
+    opacity: 0;
+    transform: translateX(100%);
+    transition: opacity 0.5s 0s;
+    transition: transform 1s ease, opacity 0.4s ease;
+   }
+
+   .close-icon {
+    position: absolute;
+    opacity: 0;
+    transform: translateX(100%);
+    transition: opacity 0.5s 0s;
+    transition: transform 1s ease, opacity 0.4s ease;
+
+   }
+
+
+@media (max-width: 1160px) {
+     .four-services {
+        max-width: 900px;
+     }
+
+     .all-tawsiyat {
+         grid-template-columns: 1fr 1fr;
+         
+     }
+
+     .stars {
+        padding-bottom: 4px;
+
+     }
+
+     .one-tawsiya {
+        height: 150px;
+     }
+
+     .profile {
+        padding: 0;
+        margin: 0;
+     }
+
+    .img-nahno img {
+        max-width: 300px;
+        margin-left: -40px;
+    }
+
+    .itasil-bina-div {
+
+    column-gap: 100px;
+    }
+
+}
+
+@media (max-width: 1050px) {
+    li {
+        margin-left: 40px;
+    }
+
+    .ana-doctor {
+        font-size: 20px;
+        max-width: 200px;
+    }
+
+      .tabib {
+        font-size: 30px;
+        max-width: 300px;
+    }
+
+     .img-nahno {
+        margin-left: 30px;
+    }
+
+    .info-doctor {
+        margin-right: 0;
+    }
+
+    .nahno-paragraph {
+       max-width: 300px;
+        }
+  
+}
+
+@media (max-width: 824px) {
+
+  .ul1 {
+    display: none;
+  }
+
+  nav {
+    position: relative;
+    display: flex;
+    align-items: center;
+    
+  }
+   
+  header {
+    display: flex;
+    justify-content: center;
+  }
+
+  .nahno-section {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding-bottom: 0;
+
+  }
+
+  .info-doctor {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+  }
+
+  .nahno-section .img-nahno img {
+    max-width: 200px;
+    margin: 0;
+    margin-top: 20px;
+  }
+
+    .nahno-section .img-nahno {
+    margin: 0;
+  }
+
+  .four-services {
+    display: grid;
+    flex-direction: row;
+    grid-template-columns: 1fr;
+    box-shadow: 0 0 5px rgb(153, 153, 153);
+    margin-bottom: 50px;
+}
+
+.itasil-bina-div {
+    display: grid;
+    flex-direction: row;
+    grid-template-columns: 1fr;
+    row-gap: 50px;
+    column-gap: 200px;
+}
+
+  .all-tawsiyat {
+    display: grid;
+    grid-template-columns: 1fr;
+}
+
+.nahno-paragraph {
+    max-width: 225px;
+    margin-bottom: 0;
+}
+
+ .khadamat-sec {
+    margin-top: 0;
+ }
+
+     
+    .menu i {
+        display: block;
+        font-size: 20px;
+    } 
+
+   .menu-items {
+    position: absolute;
+    opacity: 0;
+    background-color: rgb(212, 217, 224);
+    top: -20px;
+    height: 100vh;
+    left: 4px;
+    width: 40%;
+    padding-right: 0;
+    margin-left: -23px;
+   
+    
+   }
+
+    .menu {
+    opacity: 1;
+    z-index: 999;
+    }
+   
+    .nav-bar {
+        width: 100%;
+        display: flex;
+        justify-content: space-between;
+        margin: 0 20px;
+        position: relative;
+        
+        
+    }
+
+    .hide-the-background {
+        position: absolute;
+        opacity: 0;
+        right: -20px;
+        width: 100%;
+        height: 200vh;
+        background-color: rgba(70, 70, 70, 0.347);
+    }
+   
+    .close-icon {
+        position: absolute;
+        left: 28%;
+        top: 20px;
+        z-index: 999;
+        font-size: 25px;
+        
+        opacity: 0;
+        
+    }
+
+    .menu-items .menu-nahno, .menu-items .menu-khadamat, .menu-items .menu-itasil-bina, .menu-items .menu-tawsiyat {
+         width: 100%;
+         text-align: center;
+         border-bottom: 2px solid rgb(146, 63, 63);
+         margin-bottom: 30px;
+    }
+
+    
+    .menu-items .menu-nahno:hover , .menu-items:hover .menu-khadamat:hover, .menu-items .menu-itasil-bina:hover, .menu-items .menu-tawsiyat:hover {
+        background-color: aquamarine;
+    }
+
+    .menu-items .menu-nahno {
+        margin-top: 70px;
+    }
+}
